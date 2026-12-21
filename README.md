@@ -6,7 +6,7 @@
 
 MCP lets AI agents call real tools, which also means a poisoned tool description, a leaked token or an over-permissioned server can turn an agent against its user. This list collects the open-source projects that help you find and stop those problems, grouped by where they sit in your stack.
 
-**70 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
+**71 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
@@ -157,6 +157,7 @@ Detect and trace AI-generated content.
 - [MCP-Security-Checklist](https://github.com/slowmist/MCP-Security-Checklist) - SlowMist's security checklist for MCP-based AI tools.
 - [www-project-top-10-for-large-language-model-applications](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications) - OWASP Top 10 risks for LLM applications.
 - [inspector](https://github.com/modelcontextprotocol/inspector) - Official tool for inspecting and testing MCP servers.
+- [sonarqube-mcp-server](https://github.com/SonarSource/sonarqube-mcp-server) - Official SonarQube MCP server for code quality and security checks inside agents.
 
 **[Back to top](#contents)**
 
