@@ -6,7 +6,7 @@
 
 MCP lets AI agents call real tools, which also means a poisoned tool description, a leaked token or an over-permissioned server can turn an agent against its user. This list collects the open-source projects that help you find and stop those problems, grouped by where they sit in your stack.
 
-**67 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
+**68 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
@@ -82,6 +82,7 @@ Controls that inspect prompts, tool calls and outputs while the agent is running
 - [agentlint](https://github.com/mauhpr/agentlint) - Local guardrails that check an agent's proposed file changes and shell commands.
 - [runbook-ai](https://github.com/karthikrshet/runbook-ai) - Evidence-gated agent workflows where the model proposes and a policy layer authorizes each action.
 - [SurrogateShield](https://github.com/sherwinvishesh/SurrogateShield) - Privacy guardrail that detects and redacts PII in LLM and RAG pipelines.
+- [OpenLore](https://github.com/clay-good/OpenLore) - Deterministic, local-first code intelligence and guardrails for coding agents.
 
 **[Back to top](#contents)**
 
