@@ -6,7 +6,7 @@
 
 MCP lets AI agents call real tools, which also means a poisoned tool description, a leaked token or an over-permissioned server can turn an agent against its user. This list collects the open-source projects that help you find and stop those problems, grouped by where they sit in your stack.
 
-**59 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
+**64 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
@@ -18,6 +18,7 @@ MCP lets AI agents call real tools, which also means a poisoned tool description
 - [Red Teaming and Security Testing](#red-teaming-and-security-testing)
 - [Detection Rules and Hardening](#detection-rules-and-hardening)
 - [Learning Labs](#learning-labs)
+- [AI Content Provenance](#ai-content-provenance)
 - [Checklists, Standards and Testing Tools](#checklists-standards-and-testing-tools)
 - [Related Lists](#related-lists)
 - [More Awesome Lists](#more-awesome-lists)
@@ -39,6 +40,7 @@ Static and dynamic scanners that inspect MCP configs, tool manifests and skills 
 - [agentseal](https://github.com/getagentseal/agentseal) - Scans your machine for dangerous skills and MCP configs and watches for supply chain attacks.
 - [nova-proximity](https://github.com/Nova-Hunting/nova-proximity) - MCP and agent skills scanner powered by NOVA detection rules.
 - [medusa](https://github.com/Pantheon-Security/medusa) - AI-first security scanner, including checks for compromised Claude Code hooks and skills.
+- [saarthi](https://github.com/karthikrshet/saarthi) - Coding-agent harness with a built-in security scanner for skills, hooks and configs.
 - [akto](https://github.com/akto-api-security/akto) - Platform for securing AI agents, MCP servers, LLM apps and APIs.
 
 **[Back to top](#contents)**
@@ -76,6 +78,7 @@ Controls that inspect prompts, tool calls and outputs while the agent is running
 - [ADR](https://github.com/uber/ADR) - Uber's toolkit for agent observability, security benchmarking and threat detection.
 - [shellfirm](https://github.com/kaplanelad/shellfirm) - Guardrails that stop risky terminal commands from coding agents and humans.
 - [agentlint](https://github.com/mauhpr/agentlint) - Local guardrails that check an agent's proposed file changes and shell commands.
+- [runbook-ai](https://github.com/karthikrshet/runbook-ai) - Evidence-gated agent workflows where the model proposes and a policy layer authorizes each action.
 
 **[Back to top](#contents)**
 
@@ -112,6 +115,7 @@ Attack your own agents before someone else does.
 - [humanbound](https://github.com/humanbound/humanbound) - Adversarial testing engine, SDK and CLI for AI agents.
 - [rogue](https://github.com/rogue-security/rogue) - Agent evaluator and red team platform.
 - [agentdojo](https://github.com/ethz-spylab/agentdojo) - Benchmark environment for prompt-injection attacks and defenses on agents.
+- [agent-reliability](https://github.com/karthikrshet/agent-reliability) - Runs security checks and deterministic fault injection against tool-using agents.
 
 **[Back to top](#contents)**
 
@@ -121,6 +125,7 @@ Reusable rules and prompts for spotting and resisting attacks.
 
 - [agent-threat-rules](https://github.com/Agent-Threat-Rule/agent-threat-rules) - Open detection-rule format for AI agent threats, similar to Sigma.
 - [acip](https://github.com/Dicklesworthstone/acip) - System prompt designed to harden agents against prompt injection.
+- [ai-chatbot](https://github.com/karthikrshet/ai-chatbot) - Self-hosted website chatbot that answers only from your content, with built-in prompt-injection defense.
 
 **[Back to top](#contents)**
 
@@ -130,6 +135,14 @@ Intentionally vulnerable apps for practice.
 
 - [AIGoat](https://github.com/AISecurityConsortium/AIGoat) - Hands-on playground for prompt injection, RAG poisoning and other LLM attacks.
 - [LLMVault](https://github.com/CyberSunil/LLMVault) - Vulnerable training platform built around the OWASP LLM Top 10.
+
+**[Back to top](#contents)**
+
+## AI Content Provenance
+
+Detect and trace AI-generated content.
+
+- [ClaudeMark](https://github.com/karthikrshet/ClaudeMark) - Local-first AI watermark and provenance forensics with statistical detection, steganography checks and C2PA analysis.
 
 **[Back to top](#contents)**
 
