@@ -6,7 +6,7 @@
 
 MCP lets AI agents call real tools, which also means a poisoned tool description, a leaked token or an over-permissioned server can turn an agent against its user. This list collects the open-source projects that help you find and stop those problems, grouped by where they sit in your stack.
 
-**69 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
+**70 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
@@ -121,6 +121,7 @@ Attack your own agents before someone else does.
 - [agentdojo](https://github.com/ethz-spylab/agentdojo) - Benchmark environment for prompt-injection attacks and defenses on agents.
 - [agent-reliability](https://github.com/karthikrshet/agent-reliability) - Runs security checks and deterministic fault injection against tool-using agents.
 - [burp-ai-agent](https://github.com/six2dez/burp-ai-agent) - Burp Suite extension with MCP tooling and AI-assisted scanning.
+- [beelzebub](https://github.com/beelzebub-labs/beelzebub) - Low-code deception framework that uses AI to simulate systems as honeypots.
 
 **[Back to top](#contents)**
 
