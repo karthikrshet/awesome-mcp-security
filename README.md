@@ -6,7 +6,7 @@
 
 MCP lets AI agents call real tools, which also means a poisoned tool description, a leaked token or an over-permissioned server can turn an agent against its user. This list collects the open-source projects that help you find and stop those problems, grouped by where they sit in your stack.
 
-**64 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
+**65 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
@@ -42,6 +42,7 @@ Static and dynamic scanners that inspect MCP configs, tool manifests and skills 
 - [medusa](https://github.com/Pantheon-Security/medusa) - AI-first security scanner, including checks for compromised Claude Code hooks and skills.
 - [saarthi](https://github.com/karthikrshet/saarthi) - Coding-agent harness with a built-in security scanner for skills, hooks and configs.
 - [akto](https://github.com/akto-api-security/akto) - Platform for securing AI agents, MCP servers, LLM apps and APIs.
+- [safe-anything](https://github.com/erkamyaman/safe-anything) - Security reviewer for code and agents with 110 rules, lockfile checks and an MCP server.
 
 **[Back to top](#contents)**
 
