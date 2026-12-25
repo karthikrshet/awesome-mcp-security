@@ -37,6 +37,7 @@ Static and dynamic scanners that inspect MCP configs, tool manifests and skills 
 - [agentshield](https://github.com/affaan-m/agentshield) - Finds vulnerabilities in agent configurations, MCP servers and tool permissions.
 - [agentic-radar](https://github.com/splx-ai/agentic-radar) - Maps and scans agentic workflows to surface security risks.
 - [skillshield](https://github.com/skillshield-hq/skillshield) - Flags prompt-injection, exfiltration and malicious payload patterns in skills before install.
+- [ToolShield Audit](https://github.com/lazarus426666/toolshield-audit) - Zero-dependency scanner for MCP security risks and cross-client interoperability.
 - [agentseal](https://github.com/getagentseal/agentseal) - Scans your machine for dangerous skills and MCP configs and watches for supply chain attacks.
 - [nova-proximity](https://github.com/Nova-Hunting/nova-proximity) - MCP and agent skills scanner powered by NOVA detection rules.
 - [medusa](https://github.com/Pantheon-Security/medusa) - AI-first security scanner, including checks for compromised Claude Code hooks and skills.
