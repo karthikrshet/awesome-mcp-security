@@ -82,6 +82,7 @@ Controls that inspect prompts, tool calls and outputs while the agent is running
 - [agentlint](https://github.com/mauhpr/agentlint) - Local guardrails that check an agent's proposed file changes and shell commands.
 - [runbook-ai](https://github.com/karthikrshet/runbook-ai) - Evidence-gated agent workflows where the model proposes and a policy layer authorizes each action.
 - [SurrogateShield](https://github.com/sherwinvishesh/SurrogateShield) - Privacy guardrail that detects and redacts PII in LLM and RAG pipelines.
+- [txguard](https://github.com/idioma/txguard) - Pre-sign firewall, available as a remote MCP server, that simulates an agent wallet's unsigned transaction or EIP-712 signature and returns ALLOW / WARN / BLOCK.
 - [OpenLore](https://github.com/clay-good/OpenLore) - Deterministic, local-first code intelligence and guardrails for coding agents.
 
 **[Back to top](#contents)**
