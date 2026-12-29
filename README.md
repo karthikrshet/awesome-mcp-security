@@ -6,7 +6,7 @@
 
 MCP lets AI agents call real tools, which also means a poisoned tool description, a leaked token or an over-permissioned server can turn an agent against its user. This list collects the open-source projects that help you find and stop those problems, grouped by where they sit in your stack.
 
-**72 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
+**74 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
@@ -182,7 +182,7 @@ Other curated lists from the same maintainer:
 
 ## Contributing
 
-Know a project that belongs here? Pull requests are welcome. Read the [contributing guide](CONTRIBUTING.md) first, then add one line in the right section.
+Know a project that belongs here? Pull requests are welcome. Star this repository first, read the [contributing guide](CONTRIBUTING.md), then add one line in the right section.
 
 Found a broken link or an archived project? [Open an issue](https://github.com/karthikrshet/awesome-mcp-security/issues/new/choose).
 
