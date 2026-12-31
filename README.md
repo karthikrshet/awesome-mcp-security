@@ -45,6 +45,7 @@ Static and dynamic scanners that inspect MCP configs, tool manifests and skills 
 - [akto](https://github.com/akto-api-security/akto) - Platform for securing AI agents, MCP servers, LLM apps and APIs.
 - [safe-anything](https://github.com/erkamyaman/safe-anything) - Security reviewer for code and agents with 110 rules, lockfile checks and an MCP server.
 - [ship-safe](https://github.com/asamassekou10/ship-safe) - Security agent for AI-written software that verifies each finding with evidence.
+- [mcp-preflight](https://github.com/lsszz210/mcp-preflight) - Offline, read-only scanner that audits MCP server configuration and tool descriptions with 39 deterministic rules and returns CLEAR, REVIEW or BLOCK verdicts.
 
 **[Back to top](#contents)**
 
