@@ -68,6 +68,7 @@ A single control point in front of your MCP servers for auth, policy, logging an
 
 Controls that inspect prompts, tool calls and outputs while the agent is running.
 
+- [auditmcp](https://github.com/sushant-me/auditmcp) - Deterministic MCP auditor and signed, taint-aware call guard with Ed25519 capabilities, fail-closed enforcement, and a verifiable audit chain.
 - [Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) - Programmable safety and security rails for LLM and agentic applications.
 - [guardrails](https://github.com/guardrails-ai/guardrails) - Validators that check and correct LLM inputs and outputs.
 - [superagent](https://github.com/superagent-ai/superagent) - Protects AI apps against prompt injection, data leaks and harmful outputs.
