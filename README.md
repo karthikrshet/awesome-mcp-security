@@ -6,7 +6,7 @@
 
 MCP lets AI agents call real tools, which also means a poisoned tool description, a leaked token or an over-permissioned server can turn an agent against its user. This list collects the open-source projects that help you find and stop those problems, grouped by where they sit in your stack.
 
-**74 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
+**76 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
@@ -69,7 +69,6 @@ A single control point in front of your MCP servers for auth, policy, logging an
 
 Controls that inspect prompts, tool calls and outputs while the agent is running.
 
-- [auditmcp](https://github.com/sushant-me/auditmcp) - Deterministic MCP auditor and signed, taint-aware call guard with Ed25519 capabilities, fail-closed enforcement, and a verifiable audit chain.
 - [Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) - Programmable safety and security rails for LLM and agentic applications.
 - [guardrails](https://github.com/guardrails-ai/guardrails) - Validators that check and correct LLM inputs and outputs.
 - [superagent](https://github.com/superagent-ai/superagent) - Protects AI apps against prompt injection, data leaks and harmful outputs.
@@ -87,6 +86,7 @@ Controls that inspect prompts, tool calls and outputs while the agent is running
 - [SurrogateShield](https://github.com/sherwinvishesh/SurrogateShield) - Privacy guardrail that detects and redacts PII in LLM and RAG pipelines.
 - [txguard](https://github.com/idioma/txguard) - Pre-sign firewall, available as a remote MCP server, that simulates an agent wallet's unsigned transaction or EIP-712 signature and returns ALLOW / WARN / BLOCK.
 - [OpenLore](https://github.com/clay-good/OpenLore) - Deterministic, local-first code intelligence and guardrails for coding agents.
+- [auditmcp](https://github.com/sushant-me/auditmcp) - Deterministic MCP auditor and signed, taint-aware call guard with Ed25519 capabilities, fail-closed enforcement, and a verifiable audit chain.
 
 **[Back to top](#contents)**
 
