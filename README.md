@@ -87,6 +87,7 @@ Controls that inspect prompts, tool calls and outputs while the agent is running
 - [txguard](https://github.com/idioma/txguard) - Pre-sign firewall, available as a remote MCP server, that simulates an agent wallet's unsigned transaction or EIP-712 signature and returns ALLOW / WARN / BLOCK.
 - [OpenLore](https://github.com/clay-good/OpenLore) - Deterministic, local-first code intelligence and guardrails for coding agents.
 - [auditmcp](https://github.com/sushant-me/auditmcp) - Deterministic MCP auditor and signed, taint-aware call guard with Ed25519 capabilities, fail-closed enforcement, and a verifiable audit chain.
+- [agent-shield-mcp-lite](https://github.com/qkrgusdn1/agent-shield-mcp-lite) - Local stdio MCP server that runs eight deterministic rules over e-mail and untrusted text to flag hidden prompt-injection instructions and secret-exfiltration lures before a model reads it.
 
 **[Back to top](#contents)**
 
